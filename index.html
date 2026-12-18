@@ -1,111 +1,101 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
-<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="An overview of our app and business.">
-    <title>1999thebomb.com</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            padding: 0;
-            background-color: #f4f4f4;
-        }
-        header {
-            background-color: #FF6F61; /* Changed to coral */
-            color: #fff;
-            padding: 10px 20px;
-            text-align: center;
-            position: fixed; /* Fixed position */
-            top: 0; /* Stay at the top */
-            left: 0;
-            right: 0;
-            z-index: 1000; /* Ensure it's on top of other content */
-        }
-        nav {
-            background: #444;
-            padding: 10px;
-            text-align: center;
-            margin-top: 50px; /* Added margin to avoid overlap with the header */
-        }
-        nav a {
-            color: #fff;
-            margin: 0 10px;
-            text-decoration: none;
-        }
-        .container {
-            padding: 80px 20px; /* Added padding to account for the fixed header */
-        }
-        footer {
-            background-color: #FF6F61; /* Changed to coral */
-            color: #fff;
-            text-align: center;
-            padding: 10px 20px;
-            position: fixed; /* Fixed position */
-            bottom: 0; /* Stay at the bottom */
-            left: 0;
-            right: 0;
-        }
-        .contact, .about, .privacy {
-            background: #fff;
-            padding: 20px;
-            margin: 20px 0;
-            border-radius: 5px;
-        }
-        .contact a {
-            color: #333;
-            text-decoration: underline;
-        }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>1999 Products Inc.</title>
+  <meta name="description" content="1999 Products Inc. makes cheerful apps, starting with Scorekeepr, the score keeper for games night.">
+  <meta property="og:title" content="1999 Products Inc.">
+  <meta property="og:description" content="Cheerful apps from 1999 Products Inc., starting with Scorekeepr for iPhone and iPad.">
+  <link rel="icon" href="scorekeepr-icon.png">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <h1>1999 Products Inc.</h1>
-        <p>1999 called. It wants to work things out.</p>
-    </header>
-
-    <nav>
+  <header class="top">
+    <div class="wrap">
+      <a class="logo" href="./">1999 <span>Products</span></a>
+      <nav>
+        <a href="#apps">Apps</a>
         <a href="#about">About</a>
         <a href="#contact">Contact</a>
-        <a href="#privacy">Privacy Policy</a>
-    </nav>
+      </nav>
+    </div>
+  </header>
 
-    <div class="container">
-        <section id="about" class="about">
-            <h2>It's 1999:</h2>
-<p style="text-align: justify;">
-The world teeters on the precipice of a new millennium, a cocktail of anticipation and trepidation swirling through the zeitgeist. Y2K anxieties have seized the collective consciousness, as doomsday prophets and frantic technocrats scramble to exorcize the specter of a digital apocalypse. The internet, still in its primitive form, croaks to life through the cacophony of dial-up tones, while AOL chat rooms offer a curious window into the anonymity and artifice of online discourse, fostering a burgeoning culture of sardonic commentary and digital nihilism.
-</p>
-<p style="text-align: justify;">
-The cinematic landscape is ablaze with The Matrix, a film whose ambitious philosophy and revolutionary "bullet time" effects hold up a mirror to a generation uncertain of reality’s fabric. Meanwhile, the cultural scene is dominated by the saccharine strains of Britney Spears, whose debut album, ...Baby One More Time, has turned her into a teenage Venus. Her infectious melodies and provocative schoolgirl imagery have made her an emblem of late-20th-century pop excess, even as the world remains uncertain about what the new millennium holds.
-</p>
-<p style="text-align: justify;">
-On playgrounds and in living rooms, a new wave of consumer obsession thrives—plastic, pixelated totems that define childhood. Furby, with its unblinking eyes and unsettling babble, becomes the toy everyone desires but no one quite trusts. Tamagotchis demand constant attention, their digital lives a microcosm of mortality, as kids learn to care for—or kill—their virtual pets. And then, of course, there is Pokémon, a phenomenon that transcends mere collectible card games, spawning a cult of obsessive catalogers and battle strategists. As children trade their holographic Charizards, they are perhaps unknowingly participating in a ritual as earnest as it is absurd, a sign of the times as playful escapism mingles with a generation's burgeoning skepticism. The world stands on the edge of change, yet its inhabitants, in their sardonic detachment, can only smirk at the uncertainty of it all.
-</p>
-            
-<p style="text-align: justify;">1999 Products Inc. makes applications and sells products that capture the light-hearted joie de vivre of not knowing whether Y2K would bring certain destruction to us all. We don't take things seriously because that's what your boss is for.</p>
-        </section>
-
-        <section id="contact" class="contact">
-            <h2><a href="mailto:products@1999thebomb.com" style="color: inherit; text-decoration: none;">Contact Us</a></h2>
-            <p>If you have any questions or inquiries, feel free to reach out to us at <a href="mailto:products@1999thebomb.com">products@1999thebomb.com</a>.</p>
-        </section>
-
-        <section id="privacy" class="privacy">
-            <h2>Privacy Policy</h2>
-            <p>Your privacy is important to us. This policy explains how we handle your information.</p>
-            <p> 1. <strong>Information Collection</strong>: We do not collect any personal information from users.<br>
-                2. <strong>Data Usage</strong>: Since no personal data is collected, we do not store or use any data.<br>
-                3. <strong>Third-Party Services</strong>: We do not use third-party services that would collect user data.<br>
-                4. <strong>Contact</strong>: If you have any questions regarding this Privacy Policy, please <a href="mailto:products@1999thebomb.com">contact us</a>.</p>
-        </section>
+  <main>
+    <div class="wrap hero">
+      <span class="eyebrow">1999 Products Inc.</span>
+      <h1>1999 called.<br>It wants to <em>work things out.</em></h1>
+      <p class="lede">We make small, cheerful apps with the carefree spirit of the last year before the millennium. No ads, no accounts, no nonsense.</p>
+      <a class="btn primary" href="#apps">Meet Scorekeepr</a>
+      <a class="btn ghost" href="#contact">Get in touch</a>
     </div>
 
-    <footer>
-        <p>&copy; 2024 1999 Products Inc. All rights reserved.</p> 
-    </footer>
+    <section id="apps">
+      <div class="wrap">
+        <h2>Our apps</h2>
+        <p class="section-lede">One so far, made with care.</p>
+
+        <div class="app">
+          <div>
+            <div class="app-head">
+              <img src="scorekeepr-icon.png" alt="Scorekeepr app icon">
+              <div>
+                <h3>SCOREKEEPR</h3>
+                <p>For iPhone and iPad</p>
+              </div>
+            </div>
+            <p>Scorekeepr keeps score at games night. Pick a game, add your players, and the rules are worked out for you.</p>
+            <ul class="features">
+              <li>Fix any player's turn, or undo the last one with a tap</li>
+              <li>Carry on a game later or look back at past games</li>
+              <li>Scorekeepr Pro unlocks more games and works with Family Sharing</li>
+              <li>Your games stay on your device: no accounts, ads or tracking</li>
+            </ul>
+            <!-- Replace with Apple's official "Download on the App Store" badge and the app's App Store link once it is live. -->
+            <span class="badge-slot">Coming soon to the App Store</span>
+            <div class="small-links">
+              <a href="https://1999thebomb.com/scorekeepr/">Help and support</a>
+              <a href="https://1999thebomb.com/scorekeepr/privacy.html">Privacy policy</a>
+            </div>
+          </div>
+          <!-- Screenshot placeholders: swap each .phone div for an <img> of a real screenshot. -->
+          <div class="shots" aria-label="Scorekeepr screenshots coming soon">
+            <div class="phone"><div><img src="scorekeepr-icon.png" alt="">Screenshot coming soon</div></div>
+            <div class="phone"><div><img src="scorekeepr-icon.png" alt="">Screenshot coming soon</div></div>
+            <div class="phone"><div><img src="scorekeepr-icon.png" alt="">Screenshot coming soon</div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap two">
+        <div class="card">
+          <h3>About us</h3>
+          <p>It's 1999. Dial-up tones fill the air, everyone's waiting to see what Y2K does, and nobody is taking it too seriously.</p>
+          <p>1999 Products Inc. makes apps that capture that light-hearted feeling. We don't take things seriously, because that's what your boss is for.</p>
+        </div>
+        <div class="card" id="contact">
+          <h3>Contact</h3>
+          <p>Questions, bugs or ideas for a new game? We'd love to hear from you.</p>
+          <p class="big"><a href="mailto:products@1999thebomb.com">products@1999thebomb.com</a></p>
+          <p class="muted">1999 Products Inc.<br>British Columbia, Canada</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>&copy; 2026 1999 Products Inc. All rights reserved.</span>
+      <span>
+        <a href="https://1999thebomb.com/scorekeepr/">Support</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="mailto:products@1999thebomb.com">Email us</a>
+      </span>
+    </div>
+  </footer>
 </body>
 </html>
-
