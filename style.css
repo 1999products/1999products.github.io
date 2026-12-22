@@ -110,3 +110,6 @@ footer a { margin-left: 18px; font-weight: 600; text-decoration: none; }
   .top nav a { margin: 0 16px 0 0; }
   footer a { margin: 0 16px 0 0; }
 }
+
+/* App images removed for now */
+.app, .app.flip { grid-template-columns: 1fr; }
